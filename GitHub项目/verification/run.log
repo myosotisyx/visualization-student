@@ -1,0 +1,23 @@
+Logistic regression: 41/45 (91.1%)
+[[15  0  0]
+ [ 0 14  1]
+ [ 0  3 12]]
+  row 133, [5.1 1.5] cm, virginica -> versicolor
+  row 134, [5.6 1.4] cm, virginica -> versicolor
+  row 77, [5.  1.7] cm, versicolor -> virginica
+  row 106, [4.5 1.7] cm, virginica -> versicolor
+SAVED logistic_regions
+SAVED logistic_probabilities
+Random forest: 43/45 (95.6%)
+[[15  0  0]
+ [ 0 14  1]
+ [ 0  1 14]]
+  row 77, [5.  1.7] cm, versicolor -> virginica
+  row 106, [4.5 1.7] cm, virginica -> versicolor
+SAVED forest_regions
+SAVED forest_probabilities
+Binary model weights and intercept: [-0.60688849  2.79496216  2.4374147 ] -15.980358188671886
+SAVED boundary_3d
+SAVED probability_3d
+SAVED learning_replay
+Unfinished plotting calls: 0

@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "scikit-learn": "1.9.1",
+  "Pillow": "12.3.0",
+  "verified_history_epochs": 301,
+  "verified_png_files": [
+    "boundary_3d.png",
+    "forest_probabilities.png",
+    "forest_regions.png",
+    "learning_replay.png",
+    "logistic_probabilities.png",
+    "logistic_regions.png",
+    "probability_3d.png"
+  ]
+}
